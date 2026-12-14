@@ -1,0 +1,2 @@
+# Local development settings, in every project: they can hold licence keys and other secrets
+appsettings.[Dd]evelopment.json
